@@ -384,3 +384,70 @@ Documentation page styles
     font-size: 30px;
     cursor: pointer;
 }
+/* for the extra page*/
+
+.project-status {
+  padding-top: 100px;
+}
+
+.status-label {
+  display: inline-block;
+  margin: 8px auto 16px !important;
+  padding: 6px 18px;
+  background: #A8D0F2;
+  color: var(--navy);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+}
+
+.timeline {
+  position: relative;
+  margin: 40px auto 0;
+  max-width: 760px;
+  text-align: left;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 32px 32px;
+  border-left: 3px solid #A8D0F2;
+}
+
+.timeline-item:last-child {
+  border-left-color: transparent;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  left: -7.5px;
+  top: 4px;
+  border-radius: 50%;
+  background: #1688ff;
+}
+
+.timeline-item h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.timeline-item p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.resource-list {
+  max-width: 600px;
+  margin: 20px auto 0;
+  padding-left: 20px;
+  color: var(--muted);
+  text-align: left;
+}
+
+.resource-list li {
+  margin-bottom: 8px;
+}
