@@ -1,0 +1,243 @@
+/* main color used throughout the site */
+:root {
+  color-scheme: light;
+  --navy: #061b32;
+  --paper: #fff;
+  --muted: #536477;
+}
+
+/*  same box sizing for elements */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--navy);
+  font-family: "Avenir Next", Avenir, "Century Gothic", Montserrat, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+/* logo & navigation */
+.site-header {
+  width: min(100% - 40px, 1080px);
+  margin: 0 auto;
+  padding-top: 30px;
+}
+
+.brand {
+  display: block;
+  width: min(100%, 790px);
+  margin: 0 auto;
+}
+
+.brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.primary-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 2vw, 20px);
+  max-width: 1000px;
+  margin: 24px auto 0;
+}
+
+/* each navigation link */
+.primary-nav a {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  border: 1px solid rgb(255 255 255 / 28%);
+  background: linear-gradient(135deg, #1688ff, #0065e8);
+  color: white;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-decoration: none;
+  clip-path: polygon(13% 0, 100% 0, 87% 100%, 0 100%);
+  filter: drop-shadow(0 5px 7px rgb(6 27 50 / 16%));
+  transition: filter 180ms ease, transform 180ms ease, background 180ms ease;
+}
+
+/* hovered, focused or selected */
+.primary-nav a:hover,
+.primary-nav a:focus-visible,
+.primary-nav a[aria-current="page"] {
+  background: linear-gradient(135deg, #0c3157, #061b32);
+}
+
+.primary-nav a:hover,
+.primary-nav a:focus-visible {
+  filter: drop-shadow(0 8px 10px rgb(6 27 50 / 23%));
+  transform: translateY(-3px);
+}
+
+.primary-nav a[aria-current="page"] {
+  filter: drop-shadow(0 5px 7px rgb(6 27 50 / 20%));
+}
+
+a:focus-visible {
+  outline: 3px solid #64b5ff;
+  outline-offset: 4px;
+}
+
+/* intro page content */
+main {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+}
+
+.team-section {
+  padding: clamp(150px, 24vw, 190px) 0 54px;
+  scroll-margin-top: 24px;
+}
+
+.team-section h2 {
+  margin: 0 0 24px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 4vw, 42px);
+  align-items: start;
+}
+
+.member {
+  margin: 0;
+  text-align: center;
+}
+
+/* keep the page heading available */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.member img {
+  display: block;
+  width: min(100%, 120px);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin: 0 auto 18px;
+}
+
+.member figcaption {
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.member-name {
+  display: block;
+  font-weight: 500;
+}
+
+.member-role {
+  display: block;
+  margin-top: 3px;
+}
+
+.info-section {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 26px 0;
+  text-align: center;
+  scroll-margin-top: 24px;
+}
+
+.info-section h1,
+.info-section h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.info-section p {
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.sponsor-section {
+  padding-bottom: 18px;
+}
+
+.project-section {
+  padding-top: 18px;
+  padding-bottom: 68px;
+}
+
+footer {
+  border-top: 1px solid #e6edf4;
+  padding: 18px 20px 24px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* smaller screens, stack the menu and team into two columns */
+@media (max-width: 650px) {
+  .site-header {
+    width: min(100% - 28px, 1080px);
+    padding-top: 20px;
+  }
+
+  .primary-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .primary-nav a {
+    min-height: 58px;
+    padding: 8px 16px;
+    font-size: 0.88rem;
+  }
+
+  main {
+    width: min(100% - 32px, 1000px);
+  }
+
+  .team-section {
+    padding-top: 78px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 34px;
+  }
+
+  .member img {
+    width: min(100%, 132px);
+    margin-bottom: 12px;
+  }
+
+  .member figcaption {
+    font-size: 0.9rem;
+  }
+}
