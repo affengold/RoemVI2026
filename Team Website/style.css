@@ -9,6 +9,7 @@
 /*  same box sizing for elements */
 * {
   box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
 }
 
 html {
@@ -240,4 +241,126 @@ footer {
   .member figcaption {
     font-size: 0.9rem;
   }
+}
+
+/*
+Documentation page styles
+*/
+
+.documentation-header{
+  text-align: center;
+  padding-top: 100px;
+  font-family: "Racing Sans One", sans-serif;
+}
+.rectangle {
+    width: 100%;
+    height: 100%;
+    background: #A8D0F2;
+    clip-path: polygon(9% 0, 100% 0, 91% 100%, 0 100%);
+}
+
+.rectangles {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+
+.deliverables,
+.presentations,
+.designs {
+    position: absolute;
+    width: 700px;
+    height: 60px;
+}
+.deliverables:hover .rect-text,
+.presentations:hover .rect-text,
+.designs:hover .rect-text {
+    filter: drop-shadow(0 8px 10px rgb(6 27 50 / 23%));
+}
+.deliverables {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.deliverables:hover .rect-text {
+    filter: drop-shadow(0 8px 10px rgb(6 27 50 / 23%));
+}
+.presentations {
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.presentations:hover .rect-text {
+    filter: drop-shadow(0 8px 10px rgb(6 27 50 / 23%));
+}
+
+.designs {
+    top: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.designs:hover .rect-text {
+    filter: drop-shadow(0 8px 10px rgb(6 27 50 / 23%));
+}
+.img-rect{
+  display: block;
+  width: 100%;
+}
+.rect-text {
+    font-family: "Racing Sans One", sans-serif;
+    position: absolute;
+    font-size: 32px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    margin: 0;
+    transition: filter 180ms ease, transform 180ms ease;
+}
+
+.panel {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 80%;
+    max-width: 900px;
+    padding: 40px;
+
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgb(6 27 50 / 25%);
+
+    z-index: 100;
+}
+
+.panel.open {
+    display: block;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.grid-item {
+    padding: 30px;
+    background: #A8D0F2;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
 }

@@ -6,6 +6,10 @@
   <meta name="description" content="Documentation and deliverables for the RoemVI capstone project.">
   <title>RoemVI | Documentation</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Racing+Sans+One&display=swap" rel="stylesheet">
+  <script src="index.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -18,6 +22,55 @@
       <a href="documentation.html" aria-current="page">Documentation</a>
       <a href="extra.html">Extra</a>
     </nav>
+    <h1 class="documentation-header">Codebase</h1>
+    <p style="text-align: center;"><a>Githhub link</a></p>
+    <h1 class="documentation-header">Documentation</h1>
+    <div class="rectangles">
+      <div class="deliverables"
+          id="deliverables"
+          data-title="Team Deliverables"
+          onclick="openPanel(this)">
+          <div class="rectangle"></div>
+          <p class="rect-text">Team Deliverables</p>
+      </div>
+      <div class="presentations"
+          id="presentations"
+          data-title="Presentations"
+          onclick="openPanel(this)">
+          <div class="rectangle"></div>
+          <p class="rect-text">Presentations</p>
+      </div>
+      <div class="designs"
+          id="designs"
+          data-title="Design Documentation"
+          onclick="openPanel(this)">
+          <div class="rectangle"></div>
+          <p class="rect-text">Design Documentation</p>
+      </div>
+    </div>
+    <div id="panel" class="panel">
+      <button class="close-btn" onclick="closePanel()">×</button>
+      <h2 id="panel-title">Team Deliverables</h2>
+      <div class="grid">
+          <div class="grid-item">
+            <a href="documents/_Mini-Intro Presentation_ Roemvi.pdf" download data-category="presentations">
+              Mini-Intro Presentation
+            </a>
+          </div>
+          <div class="grid-item">
+            <a href="documents/Team Inventory Document.docx" download data-category="deliverables">
+              Team Inventory Document
+            </a>
+          </div>
+          <div class="grid-item">
+            <a href="documents/Team Standards.docx" download data-category="deliverables">
+              Team Standards
+            </a>
+          </div>  
+          <div class="grid-item">Item 5</div>
+          <div class="grid-item">Item 6</div>
+      </div>
+  </div>
   </header>
 </body>
 </html>
