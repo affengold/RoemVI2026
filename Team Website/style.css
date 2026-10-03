@@ -105,7 +105,7 @@ main {
 }
 
 .team-section {
-  padding: clamp(150px, 24vw, 190px) 0 54px;
+  padding: 25px 0 54px;
   scroll-margin-top: 24px;
 }
 
