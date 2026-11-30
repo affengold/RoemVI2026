@@ -451,3 +451,56 @@ Documentation page styles
 .resource-list li {
   margin-bottom: 8px;
 }
+.requirements-table {
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto; /* Centers the table horizontally */
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.requirements-table th,
+.requirements-table td {
+    border: 1px solid #ccc;
+    padding: 16px;
+}
+
+.requirements-table th {
+    background-color: rgb(6 27 50);
+    color: white;
+    font-size: 18px;
+}
+
+.requirements-table td {
+    background-color: #f5f5f5;
+    vertical-align: middle;
+}
+
+/* Optional: alternating row colors */
+.requirements-table tbody tr:nth-child(even) td {
+    background-color: #eaeaea;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 600px) {
+    .requirements-table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .requirements-table th,
+    .requirements-table td {
+        padding: 10px;
+    }
+}
+.concept-diagram {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto; /* Centers the image horizontally */
+}
+.tech-list{
+  color: rgb(6 27 50);
+  font-weight: 700;
+}
