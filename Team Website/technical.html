@@ -27,20 +27,53 @@
 <main>
   <section class="technical-section requirements-section" id="requirements">
     <h2>High-level Requirements</h2>
-    <p> Under Construction
-    </p>
+    <table class="requirements-table">
+        <thead>
+            <tr>
+                <th>Must Have</th>
+                <th>Should Have</th>
+                <th>Could Have</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Sensor Data Acquisition</td>
+                <td>Sensor Data Processing</td>
+                <td>Parallel Bidirectional Search Routing</td>
+            </tr>
+
+            <tr>
+                <td>Autonomous Path Routing</td>
+                <td>Obstacle Detection and Path Replanning</td>
+                <td>Predictive Obstacle Avoidance</td>
+            </tr>
+
+            <tr>
+                <td>Buggy Control Communication</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
   </section>
 
   <section class="technical-section solution-section" id="solution">
     <h2>Envisioned Solution</h2>
-    <p> Under Construction
+    <p>The proposed solution involves creating embedded software for an autonomous buggy that can navigate a course
+      10 times consecutively around a pre-determined path. An NVIDIA Jetson will be used for the bulk of the AI 
+      processing while various microcontrollers will be used for data handling with various sensors. The software
+      will operate independently of the buggy's hardware chassis and will be modular to allow for future iterations. 
     </p>
+    <img src="Photos/CopyofPortsAdaptersDiagram.drawio.png" alt="Concept diagram of the RoemVI system" class="concept-diagram">
   </section>
 
   <section class="technical-section technologies-section" id="technologies">
     <h2>Technologies</h2>
-    <p> Under Construction
-    </p>
+    <p>The following technologies will be used in the development of the autonomous buggy:</p>
+      <p class="tech-list">Programming Languages: C++, C</p>
+      <p class="tech-list">Microcontrollers: NVIDIA Jetson, FPGA</p>
+      <p class="tech-list">Sensor Technologies: LiDAR, Cameras</p>
   </section>
 </main>
 
