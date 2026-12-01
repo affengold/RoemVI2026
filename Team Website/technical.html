@@ -60,10 +60,31 @@
 
   <section class="technical-section solution-section" id="solution">
     <h2>Envisioned Solution</h2>
-    <p>The proposed solution involves creating embedded software for an autonomous buggy that can navigate a course
-      10 times consecutively around a pre-determined path. An NVIDIA Jetson will be used for the bulk of the AI 
-      processing while various microcontrollers will be used for data handling with various sensors. The software
-      will operate independently of the buggy's hardware chassis and will be modular to allow for future iterations. 
+    <p>
+    The proposed solution includes developing embedded software for an autonomous buggy 
+    that is capable of navigating a predetermined course at least ten consecutive times. 
+    The primary computing component for processing the sensory input and determining the navigation commands 
+    will be an NVIDIA Jetson. All communication between other components of the system will occur through 
+    microcontrollers. The ports and adapters architecture provides a layer of abstraction between the core 
+    navigation software and the hardware specific modules. As such this design will enable easier testing, maintenance, 
+    integration of new hardware, and possible future enhancements.
+    <br>
+    <br>
+    In addition to providing autonomous navigation, the system also will provide real time 
+    obstacle detection, dynamic path replanning, system health monitoring and safety features. 
+    The system will utilize LiDAR sensors and cameras to obtain data regarding the environment 
+    in which it exists. In the event that an unexpected obstacles are encountered by the buggy, 
+    the chosen path finding algorithm will enable the buggy to modify its path accordingly. 
+    The system will continuously monitor all aspects of the system including both hardware and 
+    software so as to identify potential failure points and cause a safe shutdown if or when needed.
+    <br>
+    <br>
+    The proposed solution addresses Boeing's needs for a more reliable, safer, and more completely 
+    developed autonomous vehicle. We propose using simulated testing, automated testing, and a modular 
+    architecture to enhance the reliability of autonomous operations, mitigate the risk of failure within 
+    the autonomous systems, and make it easier to develop additional autonomous capabilities in the future. 
+    Ultimately, our solution will provide Boeing with a dependable platform that future engineering teams can 
+    continue to expand and improve.
     </p>
     <img src="Photos/CopyofPortsAdaptersDiagram.drawio.png" alt="Concept diagram of the RoemVI system" class="concept-diagram">
   </section>

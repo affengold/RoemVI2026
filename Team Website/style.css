@@ -401,6 +401,12 @@ Documentation page styles
   font-size: 0.85rem;
 }
 
+.schedule-chart {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
 .timeline {
   position: relative;
   margin: 40px auto 0;
@@ -503,4 +509,9 @@ Documentation page styles
 .tech-list{
   color: rgb(6 27 50);
   font-weight: 700;
+}
+.schedule-chart {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
 }
